@@ -7,18 +7,23 @@ import Projects from '@/components/Projects';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import ScrollProgress from '@/components/ui/ScrollProgress';
-import BackgroundEffects from '@/components/ui/BackgroundEffects';
+import HackerBackground from '@/components/ui/HackerBackground';
+import BootSequence from '@/components/ui/BootSequence';
+import CustomCursor from '@/components/ui/CustomCursor';
 import { EffectsProvider } from '@/context/EffectsContext';
 
 export default function App() {
   return (
     <EffectsProvider>
       <div className="font-sans text-[#F2F0EB] bg-[#080808] min-h-screen selection:bg-[#FF453A] selection:text-white overflow-x-hidden relative">
+        <CustomCursor />
+        <BootSequence />
+
         {/* Top Scroll Indicator in Vivid Red */}
         <ScrollProgress />
 
         {/* Subtle Background Hacker Canvas, Charcoal Grid & Atmospheric Lighting */}
-        <BackgroundEffects />
+        <HackerBackground />
 
         {/* Global Sticky Navigation Header with FX Toggle */}
         <Navbar />

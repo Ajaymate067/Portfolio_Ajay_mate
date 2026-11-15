@@ -16,19 +16,19 @@ export default function Hero() {
     {
       num: '01',
       title: 'ABOUT',
-      desc: 'Computer science foundation, systems mindset, and engineering principles.',
+      desc: 'First-year CSE student at Newton School of Technology, exploring AI & ML.',
       href: '#about',
     },
     {
       num: '02',
       title: 'SELECTED WORK',
-      desc: 'Exploration in data structures, algorithms, and responsive web applications.',
+      desc: 'Frontend hackathon work and a team-built AI product-label analyzer.',
       href: '#projects',
     },
     {
       num: '03',
       title: 'CURRENTLY LEARNING',
-      desc: 'Deep diving into backend architecture, SQL systems, and clean interfaces.',
+      desc: 'DSA, Java, C++, command-line tools, AI-assisted coding, and frontend development.',
       href: '#skills',
     },
   ];
@@ -36,7 +36,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] flex flex-col justify-between overflow-hidden bg-[#080808] pt-28 pb-8 lg:pt-36 lg:pb-12"
+      className="relative min-h-[92vh] flex flex-col justify-between overflow-hidden bg-transparent pt-28 pb-8 lg:pt-36 lg:pb-12"
     >
       {/* ============================================================
           HUGE FLOATING 3D "PORTFOLIO" TITLE
@@ -57,7 +57,7 @@ export default function Hero() {
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-2 h-2 bg-[#FF453A]" />
                 <span className="font-mono text-xs uppercase tracking-widest text-[#AAA6A3]">
-                  Hello, I’m
+                  Hello, I&apos;m
                 </span>
               </div>
 
@@ -67,19 +67,19 @@ export default function Hero() {
                   className="font-anton text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] text-white tracking-tight uppercase leading-none"
                   style={{ fontFamily: "'Anton', 'Barlow Condensed', sans-serif" }}
                 >
-                  AJAY MATE.
+                  AJAY MATE
                 </h1>
               </div>
 
               {/* Subtitle / Role */}
               <div className="font-mono text-xs sm:text-sm text-[#F2F0EB] font-semibold tracking-wider uppercase mb-5">
-                CSE STUDENT / ASPIRING SOFTWARE ENGINEER
+                {personalInfo.role}
               </div>
 
               {/* Word-by-Word Scroll Reveal Introduction */}
               <WordReveal
                 tag="p"
-                text="Computer Science & Engineering undergraduate focused on core data structures, algorithmic reasoning, and building modern, reliable web applications. Committed to writing clean, purposeful code from first principles."
+                text={personalInfo.description}
                 className="text-sm sm:text-base text-[#AAA6A3] leading-relaxed max-w-lg mb-8"
               />
 
@@ -120,40 +120,43 @@ export default function Hero() {
 
           {/* ================= CENTRE COLUMN (PROMINENT PORTRAIT PANEL) ================= */}
           <div className="lg:col-span-4 flex items-center justify-center">
-            <div className="relative w-full max-w-[380px] aspect-[4/5] bg-gradient-to-b from-[#FF453A] to-[#C92A20] p-4 flex flex-col justify-between border border-[#FF453A]/80 shadow-2xl shadow-[#FF453A]/25">
-              
-              {/* Technical Corner Brackets */}
+            <div className="relative w-full max-w-[380px] aspect-[4/5] bg-[#0b0b0d] p-4 flex flex-col justify-between border border-[#FF453A]/80 shadow-[0_0_35px_rgba(255,69,58,0.22)] overflow-hidden">
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,69,58,0.42),transparent_48%),linear-gradient(180deg,#160c0c_0%,#0b0b0d_55%,#09090a_100%)]" />
+              <div className="absolute inset-3 border border-white/10" />
+              <div className="absolute inset-x-6 top-6 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent" />
+              <div className="absolute inset-x-6 bottom-6 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent" />
+
               <div className="corner-bracket corner-bracket-tl !border-white" />
               <div className="corner-bracket corner-bracket-tr !border-white" />
               <div className="corner-bracket corner-bracket-bl !border-white" />
               <div className="corner-bracket corner-bracket-br !border-white" />
 
-              {/* Top Technical Metadata */}
-              <div className="flex items-center justify-between font-mono text-[10px] text-white/90 tracking-widest uppercase border-b border-white/20 pb-2">
+              <div className="relative z-10 flex items-center justify-between font-mono text-[10px] text-white/90 tracking-widest uppercase border-b border-white/20 pb-2">
                 <span>// ID. 2026_AM</span>
                 <span>STATUS: ACTIVE</span>
               </div>
 
-              {/* Central Typographic Monogram Portrait Fallback */}
-              <div className="flex-1 flex flex-col items-center justify-center text-center my-4 relative">
-                <div className="absolute inset-0 flex items-center justify-center opacity-10 pointer-events-none select-none">
+              <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center my-4">
+                <div className="absolute inset-0 grid place-items-center opacity-10 pointer-events-none select-none">
                   <span className="font-anton text-[12rem] text-black">AM</span>
                 </div>
-                
+
+                <div className="absolute inset-x-8 top-12 h-16 border border-[#FF453A]/30 bg-[#FF453A]/5 backdrop-blur-sm" />
+                <div className="absolute inset-x-10 bottom-12 h-16 border border-white/10 bg-white/5" />
+
                 <div
-                  className="font-anton text-7xl sm:text-8xl md:text-9xl text-white tracking-tighter leading-none drop-shadow-md select-none"
+                  className="relative font-anton text-7xl sm:text-8xl md:text-9xl text-white tracking-tighter leading-none drop-shadow-[0_0_20px_rgba(255,69,58,0.45)] select-none"
                   style={{ fontFamily: "'Anton', 'Barlow Condensed', sans-serif" }}
                 >
                   AM
                 </div>
-                
+
                 <div className="mt-2 text-xs font-mono font-bold tracking-widest text-black bg-white px-2 py-0.5 uppercase">
                   ENGINEERING PORTFOLIO
                 </div>
               </div>
 
-              {/* Bottom Caption Bar */}
-              <div className="border-t border-white/20 pt-2 flex items-center justify-between font-mono text-[11px] text-white">
+              <div className="relative z-10 border-t border-white/20 pt-2 flex items-center justify-between font-mono text-[11px] text-white">
                 <span className="font-bold tracking-wider">AJAY MATE / PORTFOLIO</span>
                 <span className="text-white/80">01</span>
               </div>
@@ -182,12 +185,12 @@ export default function Hero() {
               ))}
             </div>
 
-            {/* Availability Indicator */}
+            {/* Current focus indicator */}
             <div className="mt-6 p-3.5 bg-[#111113] border border-[#292629] flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#FF453A] animate-pulse" />
               <div className="text-xs font-mono text-[#AAA6A3]">
-                <span className="text-[#F2F0EB] font-medium">OPEN FOR COLLABORATION</span>
-                <div className="text-[10px] text-[#666362]">Internships & Technical Roles</div>
+                <span className="text-[#F2F0EB] font-medium">FIRST-YEAR UNDERGRADUATE</span>
+                <div className="text-[10px] text-[#666362]">Learning through projects & hackathons</div>
               </div>
             </div>
           </div>

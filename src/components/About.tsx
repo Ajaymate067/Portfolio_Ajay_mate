@@ -2,18 +2,18 @@ import React from 'react';
 import SectionHeading from '@/components/ui/SectionHeading';
 import WordReveal from '@/components/ui/WordReveal';
 import { aboutData, personalInfo } from '@/data/portfolio';
-import { GraduationCap, MapPin, Check, ArrowRight } from 'lucide-react';
+import { GraduationCap, MapPin } from 'lucide-react';
 
 export default function About() {
   return (
-    <section id="about" className="section-wrapper-editorial bg-[#080808] border-b border-[#292629]">
+    <section id="about" className="section-wrapper-editorial bg-transparent border-b border-[#292629]">
       <div className="mx-auto max-w-[1280px]">
         {/* Section Heading */}
         <SectionHeading
           idPrefix="01"
           label="ABOUT"
-          title="ENGINEERING MINDSET & BACKGROUND"
-          subtitle="Understanding systems from the core upward. A disciplined approach to continuous learning and software development."
+          title="BUILDING MY FOUNDATION."
+          subtitle="I'm strengthening my software engineering fundamentals while exploring AI, frontend development, and new technologies."
         />
 
         {/* Two-Column Editorial Layout */}
@@ -29,7 +29,7 @@ export default function About() {
 
               <div className="flex items-center gap-2 mb-4 font-mono text-xs text-[#FF453A] uppercase tracking-wider">
                 <span className="w-1.5 h-1.5 bg-[#FF453A]" />
-                <span>BIOGRAPHY & PHILOSOPHY</span>
+                <span>ABOUT AJAY</span>
               </div>
 
               <WordReveal
@@ -88,15 +88,24 @@ export default function About() {
                 <div className="flex items-start gap-3.5">
                   <GraduationCap className="w-5 h-5 text-[#FF453A] flex-shrink-0 mt-0.5" />
                   <div>
-                    <div className="font-semibold text-[#F2F0EB] text-base">{personalInfo.degree}</div>
-                    <div className="text-xs text-[#AAA6A3] mt-0.5">{personalInfo.university}</div>
-                    <div className="text-xs text-[#666362] mt-1 font-mono">{personalInfo.yearOfStudy}</div>
+                    <div className="font-semibold text-[#F2F0EB] text-base">{personalInfo.university}</div>
+                    <div className="text-xs text-[#AAA6A3] mt-1">{personalInfo.degree}</div>
+                    <div className="text-xs text-[#AAA6A3] mt-1">
+                      Specialization: {personalInfo.specialization}
+                    </div>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3 pt-4 border-t border-[#292629] text-xs text-[#AAA6A3]">
-                  <MapPin className="w-4 h-4 text-[#FF453A]" />
-                  <span>Based in {personalInfo.location}</span>
+                <div className="education-track relative ml-[0.42rem] border-l border-[#FF453A]/30 pl-6 py-1 space-y-3">
+                  <div className="education-node absolute -left-[0.3rem] top-2 h-2 w-2 bg-[#FF453A]" />
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <span className="text-[#F2F0EB]">{personalInfo.yearOfStudy}</span>
+                    <span className="font-mono text-[#AAA6A3]">{personalInfo.expectedGraduation}</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-[#AAA6A3]">
+                    <MapPin className="w-3.5 h-3.5 text-[#FF453A]" />
+                    <span>{personalInfo.location}</span>
+                  </div>
                 </div>
               </div>
             </div>

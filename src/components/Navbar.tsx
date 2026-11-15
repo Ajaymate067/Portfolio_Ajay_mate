@@ -79,22 +79,24 @@ export default function Navbar() {
         className="mx-auto flex max-w-[1280px] items-center justify-between px-5 py-4 sm:px-8"
         aria-label="Main Navigation"
       >
-        {/* Logo / Monogram: AM. */}
+        {/* Interactive AM monogram */}
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, '#home')}
-          className="group flex items-center gap-2 text-decoration-none focus-visible:ring-2 focus-visible:ring-[#FF453A] rounded px-1"
+          className="brand-link group flex items-center gap-3 text-decoration-none focus-visible:ring-2 focus-visible:ring-[#FF453A] rounded px-1"
           aria-label="Ajay Mate Portfolio Home"
         >
-          <span
-            className="font-extrabold text-2xl tracking-wider text-[#F2F0EB] transition-colors group-hover:text-[#FF453A]"
-            style={{ fontFamily: "'Anton', 'Barlow Condensed', sans-serif" }}
-          >
-            AM<span className="text-[#FF453A]">.</span>
+          <span className="brand-mark" aria-hidden="true">
+            <span className="brand-mark-grid" />
+            <span className="brand-mark-a">A</span>
+            <span className="brand-mark-m">M</span>
+            <span className="brand-mark-cut" />
           </span>
-          <span className="hidden sm:inline-block font-mono text-[10px] tracking-widest text-[#AAA6A3] border-l border-[#292629] pl-2.5">
-            PORTFOLIO // 2026
+          <span className="brand-wordmark">
+            <span className="brand-name">AJAY MATE<span>.</span></span>
+            <span className="brand-caption">PORTFOLIO // 2026</span>
           </span>
+          <span className="brand-link-indicator" aria-hidden="true">↗</span>
         </a>
 
         {/* Desktop Navigation Links */}

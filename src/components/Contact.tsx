@@ -21,14 +21,14 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="section-wrapper-editorial bg-[#080808] border-b border-[#292629]">
+    <section id="contact" className="section-wrapper-editorial bg-transparent border-b border-[#292629]">
       <div className="mx-auto max-w-[1280px]">
         {/* Section Heading */}
         <SectionHeading
           idPrefix="04"
           label="CONTACT"
           title="LET'S BUILD SOMETHING."
-          subtitle="Open for internships, collaborative engineering projects, and technical discussions. Direct contact channels below."
+          subtitle="Reach out to connect about projects, hackathons, AI & ML, or frontend development."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
@@ -50,12 +50,12 @@ export default function Contact() {
                 className="font-display font-extrabold text-3xl sm:text-4xl text-[#F2F0EB] mb-4 uppercase tracking-tight"
                 style={{ fontFamily: "'Barlow Condensed', 'Anton', sans-serif" }}
               >
-                AVAILABLE FOR ENGINEERING OPPORTUNITIES.
+                LET&apos;S BUILD & LEARN TOGETHER.
               </h3>
 
               <p className="text-sm sm:text-base text-[#AAA6A3] leading-relaxed mb-8 max-w-xl">
-                Whether you have an internship position, an open source project, or wish to talk
-                about algorithmic problem solving and system development, feel free to reach out.
+                I enjoy meeting people who are building and exploring new ideas. Get in touch to
+                talk about web projects, hackathons, AI-assisted development, or technology.
               </p>
             </div>
 
