@@ -77,3 +77,56 @@
   - Accessible `[FX: ON] / [FX: OFF]` button in Navbar with `aria-pressed`.
   - Project cards lift on hover (`-translate-y-1`) with red border glow.
   - Button arrows translate smoothly on hover.
+
+
+---
+
+## 6. Iteration 5 S&AI Assessment Content & Verification Checks
+- [x] **Hero Section**:
+  - Name: Ajay Mate.
+  - Professional title matches exact specification.
+  - Intro paragraph specifies Newton School of Technology, Pune.
+  - 3 Buttons: "Explore My Work", "View GitHub" (`https://github.com/Ajaymate067`), "Contact Me".
+- [x] **About Me Section**:
+  - 4 natural paragraphs matching exact prompt text.
+  - Highlights engineering mindset, boundary cases, and GitHub collaboration.
+- [x] **Education Section**:
+  - Newton School of Technology, Pune, Maharashtra, India.
+  - B.Tech CSE (Artificial Intelligence and Machine Learning).
+  - Status: First Year · Expected Graduation: 2030.
+  - No invented CGPA or grades.
+- [x] **S&AI Open-Source Contributions Section**:
+  - Title and exact summary text present.
+  - Links to original repo (`https://github.com/S-AI-Projects/algo`) and fork (`https://github.com/Ajaymate067/algo`).
+  - All 10 PRs displayed:
+    - [x] R61-T001: PHP 8 String Interpolation (PR #70)
+    - [x] R61-T002: Left and Right Sum Differences (PR #71)
+    - [x] R61-T003: Levenshtein Distance – Dynamic Programming (PR #72)
+    - [x] R61-T004: Maximum-Sum Sliding Window (PR #73)
+    - [x] R61-T005: Round Robin Scheduling (PR #74)
+    - [x] R61-T006: Recursion Performance Comparison (PR #75)
+    - [x] R61-T007: Greedy Graph Coloring (PR #76)
+    - [x] R61-T008: Arguments vs Parameters (PR #77)
+    - [x] R61-T009: C# Parameter Passing (PR #78)
+    - [x] R61-T010: Number of Provinces (PR #79)
+  - Displayed with status: "Submitted · View PR on GitHub" (no fake merged claims).
+- [x] **Projects Section**:
+  - [x] Project 1: VECTORVERSE – Inside the Mind of an LLM (`https://llm-pipelime.vercel.app/`, `https://github.com/Ajaymate067/LLM-pipelime`)
+  - [x] Project 2: Dev Club Frontend Hackathon (`https://fronted-hackathon-dev-club.vercel.app/`, `https://github.com/Ajaymate067/Fronted-Hackathon---Dev-Club`)
+  - [x] Project 3: LabelLens (`https://labellens-gy7f.onrender.com/`, NST ADYPU Hacktoberfest Hack Day, README & Slides 1–8 role, team disclaimer)
+- [x] **Skills Section**:
+  - 4 categories: Programming Languages, Web Development, AI and Machine Learning, Developer Tools.
+  - Explicit proficiency levels: Fundamentals, Learning, Project Experience (no percentage bars).
+- [x] **Achievements Section**:
+  - S&AI Open-Source Contributions (10 PRs).
+  - Hacktoberfest Hack Day (24–25 Oct 2026, NST ADYPU).
+  - Dev Club Frontend Hackathon.
+- [x] **Contact & Footer**:
+  - Email: `mateajay6@gmail.com`
+  - GitHub: `https://github.com/Ajaymate067`
+  - LinkedIn: `https://www.linkedin.com/in/ajay-mate-7604ab322/`
+  - Dynamic copyright year.
+- [x] **Navigation & Responsiveness**:
+  - Navbar links navigate to all 8 sections.
+  - Mobile drawer closes when a link is clicked.
+  - Zero horizontal scrollbar overflow.

@@ -1,6 +1,8 @@
-# Ajay Mate — Futuristic Editorial Developer Portfolio
+# Ajay Mate — Developer & S&AI Assessment Portfolio
 
-A bold, high-contrast, editorial personal portfolio for **Ajay Mate**, Computer Science & Engineering undergraduate and aspiring software engineer. Inspired by cinematic, futuristic design systems featuring near-black backgrounds, vivid red accents, oversized outlined display typography, sharp rectangular panels, and technical registration details.
+A bold, high-contrast, editorial personal portfolio for **Ajay Mate**, First-Year B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Newton School of Technology, Pune.
+
+This portfolio is customized to meet all requirements of the **S&AI Project Portfolio Assessment**, prioritizing complete, factual information regarding academic studies, open-source pull requests, verified projects, and hackathon experiences.
 
 ---
 
@@ -24,20 +26,71 @@ A bold, high-contrast, editorial personal portfolio for **Ajay Mate**, Computer 
 
 ---
 
-## 📐 Layout & Composition Highlights
+## 📐 Portfolio Sections & S&AI Requirements
 
-### 1. Three-Column Editorial Hero
-- **Background**: Massive outlined `PORTFOLIO` lettering (`-webkit-text-stroke: 1.5px rgba(255, 69, 58, 0.45)`, overflow clipped, non-overflowing).
-- **Left Column**: "Hello, I’m" tag, "AJAY MATE." set in large condensed white lettering on a solid red rectangular block, role label, concise personal bio, and rectangular buttons ("View Projects", "Contact Me").
-- **Center Column**: Prominent red portrait card featuring high-contrast "AM" typography fallback, technical corner brackets, and framing captions.
-- **Right Column**: Numbered quick index (`01 / ABOUT`, `02 / SELECTED WORK`, `03 / CURRENTLY LEARNING`) separated by thin rules.
-- **Sub-Hero Strip**: Monospace navigation strip with section numbers and red indicator.
+### 1. Hero Section
+- **Name**: Ajay Mate
+- **Title**: First-Year B.Tech CSE Student | AI & ML Enthusiast | Aspiring Software Engineer
+- **Institution**: Newton School of Technology, Pune
+- **Buttons**:
+  - `Explore My Work` (scrolls to Projects)
+  - `View GitHub` (direct link to `https://github.com/Ajaymate067`)
+  - `Contact Me` (scrolls to Contact)
 
-### 2. Lower Sections
-- **01 / About**: Two-column layout with engineering mindset biography, academic snapshot, and active study tracks.
-- **02 / Selected Work**: Rectangular cards with problem statement, individual contributions, tech stack tags, and case study detail modals.
-- **03 / Technical Skills**: Structured grid without fake percentage bars, cleanly separating confirmed skills from topics actively being explored.
-- **04 / Contact**: "LET'S BUILD SOMETHING." headline, direct email copy action, verified links, and "Back to Top" control.
+### 2. About Me (`#about`)
+- Natural narrative covering engineering mindset, first-principles algorithmic learning, handling edge cases, and GitHub collaboration.
+- Zero exaggerated claims; strictly represents first-year status and growth.
+
+### 3. Education (`#education`)
+- **Institution**: Newton School of Technology
+- **Location**: Pune, Maharashtra, India
+- **Degree**: Bachelor of Technology (B.Tech)
+- **Branch**: Computer Science and Engineering
+- **Specialization**: Artificial Intelligence and Machine Learning
+- **Current Status**: First Year
+- **Expected Graduation**: 2030
+
+### 4. Technical Skills (`#skills`)
+- Organized into 4 explicit categories:
+  - **Programming Languages**: Python (Fundamentals), Java (Learning), C++ (Learning)
+  - **Web Development**: HTML, CSS, JavaScript, React, TypeScript (Project Experience)
+  - **AI and Machine Learning**: AI/ML Fundamentals, LLM Concepts, Tokenization, Embeddings, Semantic Similarity, Vector Search Concepts
+  - **Developer Tools**: Git (Fundamentals), GitHub, VS Code, Vite, Antigravity, Codex, Claude Code
+- **Proficiency Tags**: `Fundamentals` · `Learning` · `Project Experience` (No fake percentage bars).
+
+### 5. Featured Projects (`#projects`)
+- **VECTORVERSE – Inside the Mind of an LLM**: Interactive browser-based AI learning lab visualizing tokenization, high-dimensional vector embeddings, semantic distance, and 3D vector space via Three.js.
+  - [Live Demo](https://llm-pipelime.vercel.app/) · [GitHub Repo](https://github.com/Ajaymate067/LLM-pipelime)
+- **Dev Club Frontend Hackathon**: Recruitment hackathon project presenting developer community initiatives and activities.
+  - [Live Demo](https://fronted-hackathon-dev-club.vercel.app/) · [GitHub Repo](https://github.com/Ajaymate067/Fronted-Hackathon---Dev-Club)
+- **LabelLens**: AI-powered product-label analysis application.
+  - Role: README documentation & Google Slides 1–8 during NST ADYPU Hacktoberfest Hack Day (24–25 Oct 2026).
+  - [Live Demo](https://labellens-gy7f.onrender.com/)
+
+### 6. S&AI Open-Source Contributions (`#sai-contributions`) — Core Assessment
+- **Upstream Repository**: [S-AI-Projects/algo](https://github.com/S-AI-Projects/algo)
+- **Fork Repository**: [Ajaymate067/algo](https://github.com/Ajaymate067/algo)
+- **10 Verified Pull Requests**:
+  1. `R61-T001` — PHP 8 String Interpolation ([PR #70](https://github.com/S-AI-Projects/algo/pull/70))
+  2. `R61-T002` — Left and Right Sum Differences ([PR #71](https://github.com/S-AI-Projects/algo/pull/71))
+  3. `R61-T003` — Levenshtein Distance – Dynamic Programming ([PR #72](https://github.com/S-AI-Projects/algo/pull/72))
+  4. `R61-T004` — Maximum-Sum Sliding Window ([PR #73](https://github.com/S-AI-Projects/algo/pull/73))
+  5. `R61-T005` — Round Robin Scheduling ([PR #74](https://github.com/S-AI-Projects/algo/pull/74))
+  6. `R61-T006` — Recursion Performance Comparison ([PR #75](https://github.com/S-AI-Projects/algo/pull/75))
+  7. `R61-T007` — Greedy Graph Coloring ([PR #76](https://github.com/S-AI-Projects/algo/pull/76))
+  8. `R61-T008` — Arguments vs Parameters ([PR #77](https://github.com/S-AI-Projects/algo/pull/77))
+  9. `R61-T009` — C# Parameter Passing ([PR #78](https://github.com/S-AI-Projects/algo/pull/78))
+  10. `R61-T010` — Number of Provinces ([PR #79](https://github.com/S-AI-Projects/algo/pull/79))
+
+### 7. Achievements & Experience (`#achievements`)
+- **S&AI Open-Source Contributions**: 10 PRs submitted covering invariants, boundary cases, and documentation.
+- **Hacktoberfest Hack Day**: 24–25 October 2026 at NST ADYPU; LabelLens README and pitch slides 1–8.
+- **Dev Club Frontend Hackathon**: Recruitment hackathon frontend implementation.
+
+### 8. Contact (`#contact`)
+- **Email**: [mateajay6@gmail.com](mailto:mateajay6@gmail.com)
+- **GitHub**: [github.com/Ajaymate067](https://github.com/Ajaymate067)
+- **LinkedIn**: [linkedin.com/in/ajay-mate-7604ab322](https://www.linkedin.com/in/ajay-mate-7604ab322/)
 
 ---
 
@@ -59,12 +112,3 @@ Open **`http://localhost:5173/`** to view the live website.
 npm run build
 ```
 Generates production assets in `dist/`.
-
----
-
-## 📝 Content Customization
-All factual personal information, skills, and projects can be edited in:
-```
-src/data/portfolio.ts
-```
-No layout or JSX files need to be edited to update content.

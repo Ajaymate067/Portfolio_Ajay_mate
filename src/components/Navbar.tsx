@@ -16,7 +16,16 @@ export default function Navbar() {
       setScrolled(window.scrollY > 20);
 
       // Track active section for clean indicator
-      const sections = ['home', 'about', 'projects', 'skills', 'contact'];
+      const sections = [
+        'home',
+        'about',
+        'education',
+        'skills',
+        'projects',
+        'sai-contributions',
+        'achievements',
+        'contact',
+      ];
       const scrollPos = window.scrollY + 200;
       for (const section of sections) {
         const el = document.getElementById(section);
@@ -79,28 +88,26 @@ export default function Navbar() {
         className="mx-auto flex max-w-[1280px] items-center justify-between px-5 py-4 sm:px-8"
         aria-label="Main Navigation"
       >
-        {/* Interactive AM monogram */}
+        {/* Logo / Monogram: AM. */}
         <a
           href="#home"
           onClick={(e) => handleLinkClick(e, '#home')}
-          className="brand-link group flex items-center gap-3 text-decoration-none focus-visible:ring-2 focus-visible:ring-[#FF453A] rounded px-1"
+          className="group flex items-center gap-2 text-decoration-none focus-visible:ring-2 focus-visible:ring-[#FF453A] rounded px-1"
           aria-label="Ajay Mate Portfolio Home"
         >
-          <span className="brand-mark" aria-hidden="true">
-            <span className="brand-mark-grid" />
-            <span className="brand-mark-a">A</span>
-            <span className="brand-mark-m">M</span>
-            <span className="brand-mark-cut" />
+          <span
+            className="font-extrabold text-2xl tracking-wider text-[#F2F0EB] transition-colors group-hover:text-[#FF453A]"
+            style={{ fontFamily: "'Anton', 'Barlow Condensed', sans-serif" }}
+          >
+            AM<span className="text-[#FF453A]">.</span>
           </span>
-          <span className="brand-wordmark">
-            <span className="brand-name">AJAY MATE<span>.</span></span>
-            <span className="brand-caption">PORTFOLIO // 2026</span>
+          <span className="hidden sm:inline-block font-mono text-[10px] tracking-widest text-[#AAA6A3] border-l border-[#292629] pl-2.5">
+            PORTFOLIO // 2026
           </span>
-          <span className="brand-link-indicator" aria-hidden="true">↗</span>
         </a>
 
         {/* Desktop Navigation Links */}
-        <div className="hidden md:flex items-center gap-1 font-mono text-xs">
+        <div className="hidden lg:flex items-center gap-0.5 xl:gap-1 font-mono text-[11px] xl:text-xs">
           {navLinks.map((link) => {
             const isActive = activeSection === link.href.replace('#', '');
             return (
@@ -108,7 +115,7 @@ export default function Navbar() {
                 key={link.label}
                 href={link.href}
                 onClick={(e) => handleLinkClick(e, link.href)}
-                className={`relative px-4 py-2 transition-all duration-200 tracking-wider uppercase flex items-center gap-1.5 ${
+                className={`relative px-2.5 xl:px-3.5 py-1.5 transition-all duration-200 tracking-wider uppercase flex items-center gap-1.5 ${
                   isActive
                     ? 'text-[#F2F0EB] font-semibold'
                     : 'text-[#AAA6A3] hover:text-[#F2F0EB]'
@@ -119,7 +126,7 @@ export default function Navbar() {
                 )}
                 <span>{link.label}</span>
                 {isActive && (
-                  <span className="absolute bottom-0 left-4 right-4 h-[2px] bg-[#FF453A]" />
+                  <span className="absolute bottom-0 left-2.5 right-2.5 h-[2px] bg-[#FF453A]" />
                 )}
               </a>
             );
@@ -127,7 +134,7 @@ export default function Navbar() {
         </div>
 
         {/* Right Action: FX Toggle + Let's Talk CTA */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5">
           {/* Effects On / Off Controller */}
           <button
             onClick={toggleEffects}
@@ -150,7 +157,7 @@ export default function Navbar() {
           <a
             href="#contact"
             onClick={(e) => handleLinkClick(e, '#contact')}
-            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-mono font-semibold tracking-wider uppercase bg-[#111113] border border-[#292629] text-[#F2F0EB] hover:border-[#FF453A] hover:text-[#FF453A] transition-all"
+            className="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 text-xs font-mono font-semibold tracking-wider uppercase bg-[#111113] border border-[#292629] text-[#F2F0EB] hover:border-[#FF453A] hover:text-[#FF453A] transition-all"
           >
             <span>Let&apos;s Talk</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -159,7 +166,7 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="flex md:hidden items-center justify-center h-10 w-10 border border-[#292629] bg-[#111113] text-[#F2F0EB] hover:border-[#FF453A] transition-colors"
+            className="flex lg:hidden items-center justify-center h-10 w-10 border border-[#292629] bg-[#111113] text-[#F2F0EB] hover:border-[#FF453A] transition-colors"
             aria-expanded={mobileOpen}
             aria-controls={mobileMenuId}
             aria-label={mobileOpen ? 'Close Navigation Menu' : 'Open Navigation Menu'}
@@ -173,7 +180,7 @@ export default function Navbar() {
       {mobileOpen && (
         <div
           id={mobileMenuId}
-          className="fixed inset-0 top-[65px] bg-[#080808]/98 backdrop-blur-xl z-40 md:hidden flex flex-col px-6 py-8 border-t border-[#292629]"
+          className="fixed inset-0 top-[65px] bg-[#080808]/98 backdrop-blur-xl z-40 lg:hidden flex flex-col px-6 py-8 border-t border-[#292629] overflow-y-auto"
         >
           <div className="font-mono text-xs text-[#FF453A] uppercase tracking-widest mb-6 flex items-center justify-between">
             <span className="flex items-center gap-2">

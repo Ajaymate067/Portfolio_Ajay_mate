@@ -2,8 +2,11 @@ import React from 'react';
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
+import Education from '@/components/Education';
 import Skills from '@/components/Skills';
 import Projects from '@/components/Projects';
+import SAIContributions from '@/components/SAIContributions';
+import Achievements from '@/components/Achievements';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import ScrollProgress from '@/components/ui/ScrollProgress';
@@ -22,7 +25,7 @@ export default function App() {
         {/* Top Scroll Indicator in Vivid Red */}
         <ScrollProgress />
 
-        {/* Subtle Background Hacker Canvas, Charcoal Grid & Atmospheric Lighting */}
+        {/* Background Hacker Canvas, Floating Windows & Atmospheric Grid */}
         <HackerBackground />
 
         {/* Global Sticky Navigation Header with FX Toggle */}
@@ -32,8 +35,11 @@ export default function App() {
         <main id="main-content" className="relative z-10">
           <Hero />
           <About />
-          <Projects />
+          <Education />
           <Skills />
+          <Projects />
+          <SAIContributions />
+          <Achievements />
           <Contact />
         </main>
 

@@ -11,7 +11,8 @@ export default function BeyondAcademics() {
           subtitle="What drives me outside of regular coursework."
         />
         <p className="text-lg text-text-secondary max-w-3xl">
-          I enjoy participating in hackathons, building web applications, experimenting with AI-assisted development, and exploring new technologies.
+          {/* Placeholder – replace with your own content */}
+          I enjoy hackathons, open‑source contributions, AI experiments, and building side projects.
         </p>
       </div>
     </section>

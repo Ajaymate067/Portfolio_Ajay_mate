@@ -1,70 +1,108 @@
+import React from 'react';
 import SectionHeading from '@/components/ui/SectionHeading';
-import { skillCategories } from '@/data/portfolio';
+import { skillCategories, SkillLevel } from '@/data/portfolio';
+
+const levelBadgeStyles: Record<SkillLevel, string> = {
+  Fundamentals: 'bg-[#00F0FF]/10 text-[#00F0FF] border-[#00F0FF]/30',
+  'Project Experience': 'bg-[#FF453A]/10 text-[#FF453A] border-[#FF453A]/30',
+  Learning: 'bg-[#18181b] text-[#AAA6A3] border-[#292629]',
+};
 
 export default function Skills() {
   return (
-    <section id="skills" className="section-wrapper-editorial bg-transparent border-b border-[#292629]">
+    <section id="skills" className="section-wrapper-editorial bg-[#080808] border-b border-[#292629]">
       <div className="mx-auto max-w-[1280px]">
+        {/* Section Heading */}
         <SectionHeading
           idPrefix="03"
           label="SKILLS & TOOLKIT"
-          title="LEARNING IN PUBLIC."
-          subtitle="A transparent snapshot of what I have learned, what I am studying, and the tools I use or explore."
+          title="TECHNICAL COMPETENCIES"
+          subtitle="Honest assessment of programming languages, web engineering, AI concepts, and developer tools actively used in academic coursework and projects. Grounded in actual experience without arbitrary percentage meters."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          {skillCategories.map((category, categoryIndex) => {
-            const CategoryIcon = category.icon;
+        {/* Legend / Key */}
+        <div className="flex flex-wrap items-center gap-4 mb-8 p-3.5 bg-[#111113] border border-[#292629] text-xs font-mono">
+          <span className="text-[#666362] uppercase tracking-wider">// Proficiency Key:</span>
+          <div className="flex items-center gap-2">
+            <span className={`px-2 py-0.5 border text-[10px] ${levelBadgeStyles['Fundamentals']}`}>
+              Fundamentals
+            </span>
+            <span className="text-[#AAA6A3] text-[11px]">Core grounding</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className={`px-2 py-0.5 border text-[10px] ${levelBadgeStyles['Project Experience']}`}>
+              Project Experience
+            </span>
+            <span className="text-[#AAA6A3] text-[11px]">Applied in live code</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className={`px-2 py-0.5 border text-[10px] ${levelBadgeStyles['Learning']}`}>
+              Learning
+            </span>
+            <span className="text-[#AAA6A3] text-[11px]">Active coursework &amp; study</span>
+          </div>
+        </div>
+
+        {/* Skills Grid: 4 Domains */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {skillCategories.map((category, idx) => {
+            const Icon = category.icon;
             return (
-              <article
+              <div
                 key={category.id}
-                className="editorial-panel group relative flex flex-col p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#FF453A]/60 hover:shadow-[0_8px_28px_rgba(255,69,58,0.12)]"
+                className="editorial-panel p-6 sm:p-7 flex flex-col justify-between"
               >
                 <div className="corner-bracket corner-bracket-tl" />
                 <div className="corner-bracket corner-bracket-tr" />
                 <div className="corner-bracket corner-bracket-bl" />
                 <div className="corner-bracket corner-bracket-br" />
 
-                <div className="flex items-center justify-between gap-3 border-b border-[#292629] pb-4">
-                  <div className="flex items-center gap-2.5">
-                    <CategoryIcon className="h-4 w-4 text-[#FF453A]" />
-                    <h3 className="font-display font-bold text-lg text-[#F2F0EB] uppercase tracking-tight">
-                      {category.title}
-                    </h3>
-                  </div>
-                  <span className="font-mono text-[10px] text-[#666362]">0{categoryIndex + 1}</span>
-                </div>
-
-                <p className="mt-4 mb-5 text-xs leading-relaxed text-[#AAA6A3]">
-                  {category.subtitle}
-                </p>
-
-                <ul className="space-y-2.5">
-                  {category.skills.map((skill) => {
-                    const SkillIcon = skill.icon;
-                    return (
-                      <li
-                        key={skill.name}
-                        className="group/skill flex items-center gap-3 border border-[#292629] bg-[#080808]/80 px-3 py-3 transition-colors hover:border-[#FF453A]/50"
+                <div>
+                  {/* Category Header */}
+                  <div className="flex items-center justify-between gap-3 mb-3 pb-3 border-b border-[#292629]">
+                    <div className="flex items-center gap-2.5">
+                      <div className="w-8 h-8 rounded bg-[#18181b] border border-[#292629] flex items-center justify-center text-[#FF453A]">
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <h3
+                        className="font-display font-bold text-xl text-[#F2F0EB] tracking-tight uppercase"
+                        style={{ fontFamily: "'Barlow Condensed', 'Anton', sans-serif" }}
                       >
-                        <SkillIcon className="h-4 w-4 shrink-0 text-[#FF453A]" />
-                        <span className="min-w-0 flex-1">
-                          <span className="block text-sm font-medium text-[#F2F0EB]">{skill.name}</span>
-                          <span className="mt-0.5 block font-mono text-[10px] leading-relaxed text-[#777270]">
-                            {skill.tag}
-                          </span>
-                        </span>
-                        <span className="h-1.5 w-1.5 shrink-0 bg-[#FF453A]/60 transition-all group-hover/skill:scale-125 group-hover/skill:bg-[#FF453A]" />
-                      </li>
-                    );
-                  })}
-                </ul>
+                        {category.title}
+                      </h3>
+                    </div>
+                    <span className="font-mono text-[10px] text-[#666362]">DOMAIN 0{idx + 1}</span>
+                  </div>
 
-                <div className="mt-auto pt-5 flex items-center gap-2 font-mono text-[10px] uppercase tracking-wider text-[#777270]">
-                  <span className="h-1.5 w-1.5 animate-pulse bg-[#FF453A]" />
-                  {category.id === 'learned' ? 'FOUNDATION' : category.id === 'learning' ? 'IN PROGRESS' : 'WORKBENCH'}
+                  <p className="text-xs text-[#AAA6A3] mb-5 leading-relaxed">
+                    {category.subtitle}
+                  </p>
+
+                  {/* Skills List */}
+                  <div className="space-y-2">
+                    {category.skills.map((skill, sIdx) => (
+                      <div
+                        key={sIdx}
+                        className="px-3.5 py-2.5 bg-[#080808] border border-[#292629] flex items-center justify-between hover:border-[#FF453A]/50 transition-colors"
+                      >
+                        <span className="text-xs sm:text-sm font-medium text-[#F2F0EB]">
+                          {skill.name}
+                        </span>
+                        <span
+                          className={`font-mono text-[10px] px-2 py-0.5 border tracking-wider ${levelBadgeStyles[skill.level]}`}
+                        >
+                          {skill.level}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </article>
+
+                <div className="mt-5 pt-3 border-t border-[#292629] flex items-center justify-between text-[10px] font-mono text-[#666362]">
+                  <span>CATEGORY: {category.id.toUpperCase()}</span>
+                  <span className="text-[#FF453A]">VERIFIED // COURSEWORK &amp; CODE</span>
+                </div>
+              </div>
             );
           })}
         </div>

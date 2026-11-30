@@ -30,10 +30,6 @@ export default function HackerCanvas() {
     if (!canvas) return;
     const ctx = canvas.getContext('2d', { alpha: true });
     if (!ctx) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      return;
-    }
 
     let animationFrameId: number;
     let isVisible = !document.hidden;
@@ -47,7 +43,7 @@ export default function HackerCanvas() {
 
     const initColumns = () => {
       const isMobile = width < 768;
-      const columnSpacing = isMobile ? 76 : 38;
+      const columnSpacing = isMobile ? 55 : 38;
       const colCount = Math.floor(width / columnSpacing);
       columns = [];
 
@@ -99,14 +95,17 @@ export default function HackerCanvas() {
       isVisible = !document.hidden;
       if (isVisible) {
         lastFrameTime = performance.now();
-        animationFrameId = requestAnimationFrame(render);
       }
     };
     document.addEventListener('visibilitychange', handleVisibilityChange);
 
     // Main render loop
     const render = (now: number) => {
-      if (!isVisible) return;
+      if (!effectsEnabled || !isVisible) {
+        // Just clear or hold
+        return;
+      }
+
       animationFrameId = requestAnimationFrame(render);
 
       // Throttle to ~30-36 FPS for minimal CPU/battery impact
@@ -197,3 +196,4 @@ export default function HackerCanvas() {
     />
   );
 }
+
